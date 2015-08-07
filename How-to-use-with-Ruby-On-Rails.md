@@ -4,7 +4,7 @@ Hi guys, getting this baby running on rails is easy as hell, here you go:
 `source 'http://rails-assets.org'`
 
 2) Somewhere below in your Gemfile add:
-`gem 'rails-assets-RRSSB’`
+`gem 'rails-assets-RRSSB'`
 
 3) In your application.js, include:
 `//= require RRSSB`
